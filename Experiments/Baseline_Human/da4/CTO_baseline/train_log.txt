@@ -1,0 +1,2 @@
+***** Training starts *****
+save directory: /Users/vuhaituan/Downloads/CTO-main/Experiments/Baseline_Human/da4/CTO_baseline

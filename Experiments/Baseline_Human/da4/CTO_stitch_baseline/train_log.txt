@@ -1,0 +1,6 @@
+***** Training starts *****
+save directory: /Users/vuhaituan/Downloads/CTO-main/Experiments/Baseline_Human/da4/CTO_stitch_baseline
+=> Initial learning rate: 0.0001
+=> Batch size: 2
+=> Number of training iterations: 50 * 22
+=> Training epochs: 50

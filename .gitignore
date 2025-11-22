@@ -1,0 +1,29 @@
+*/.idea
+**/__pycache__/
+*/.vscode
+
+# Model files (too large for GitHub)
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.h5
+*.hdf5
+
+# Large data files
+*.npy
+*.npz
+
+# Log files
+*.log
+
+# Virtual environment
+venv/
+env/
+.env
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~
